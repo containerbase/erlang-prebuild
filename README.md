@@ -1,6 +1,6 @@
 # containerbase Erlang/OTP releases
 
-[![build](https://github.com/containerbase/erlang-prebuild/actions/workflows/build.yml/badge.svg)](https://github.com/containerbase/erlang-prebuild/actions/workflows/build.yml)
+[![build](https://github.com/containerbase/erlang-prebuild/actions/workflows/build-push.yml/badge.svg?branch=main)](https://github.com/containerbase/erlang-prebuild/actions/workflows/build-push.yml?query=branch%3Amain)
 ![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/containerbase/erlang-prebuild)
 ![License: MIT](https://img.shields.io/github/license/containerbase/erlang-prebuild)
 
