@@ -71,5 +71,6 @@
     "25.2.2.0",
     "25.2.3.0"
   ],
-  "reverse": true
+  "reverse": true,
+  "eol": { "product": "erlang", "stream": "major" }
 }
