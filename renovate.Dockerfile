@@ -6,21 +6,14 @@
 # makes lint happy
 FROM scratch
 
-
-# renovate: datasource=docker depName=erlang
-ENV ERLANG_VERSION=22.3.4.27
-
-# renovate: datasource=docker depName=erlang
-ENV ERLANG_VERSION=23.3.4.20
-
-# renovate: datasource=docker depName=erlang
-ENV ERLANG_VERSION=24.3.4.17
-
-# renovate: datasource=docker depName=erlang
-ENV ERLANG_VERSION=25.3.2.21
-
-# renovate: datasource=docker depName=erlang
-ENV ERLANG_VERSION=26.2.5.21
-
+# EOL: 2027-05
 # renovate: datasource=docker depName=erlang
 ENV ERLANG_VERSION=27.3.4.20
+
+# EOL: 2028-05
+# renovate: datasource=docker depName=erlang
+ENV ERLANG_VERSION=28.5.0.9
+
+# EOL: 2029-05
+# renovate: datasource=docker depName=erlang
+ENV ERLANG_VERSION=29.1.3
